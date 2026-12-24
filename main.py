@@ -1,3 +1,9 @@
+"""Washing Machine — one-line make.fun entry.
+
+Writes the washing machine's excuse for eating one sock to
+/output/entry.txt. The LINE string is the entry and must stay
+byte-for-byte identical; only this header comment may change.
+"""
 import os
 
 # The entry: the washing machine's excuse for eating one sock — it kept
